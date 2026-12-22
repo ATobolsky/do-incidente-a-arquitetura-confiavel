@@ -74,7 +74,9 @@ O relatório da suíte é JSON com `id`, `pass`, `reason`, `kind` e, quando coub
 
 O workflow `.github/workflows/gate.yml` sobe o compose e roda o gate em push e pull request.
 
-Os links de execução do GitHub Actions só existirão depois que este repositório for publicado. Não há remote nem push nesta entrega local. Quando o fork existir, o README deve apontar uma execução aprovada na `main` e outra reprovada com uma correção desfeita de propósito.
+Execução aprovada na `main`: https://github.com/ATobolsky/do-incidente-a-arquitetura-confiavel/actions/runs/50934829448
+
+Execução reprovada depois de desfazer o isolamento do cache por empresa: https://github.com/ATobolsky/do-incidente-a-arquitetura-confiavel/actions/runs/50935273330
 
 ## Mapa de decisões
 
